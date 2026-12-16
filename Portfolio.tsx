@@ -1,10 +1,11 @@
+
 const projects = [
   {
     title: "Branding",
     titleRu: "Фирменный стиль",
     category: "Айдентика",
     description: "Логотип, носители и визуальная система для локального бренда",
-    image: "/images/portfolio-branding.jpg",
+    image: `${import.meta.env.BASE_URL}portfolio-branding.jpg`,
     wide: true,
   },
   {
@@ -12,7 +13,7 @@ const projects = [
     titleRu: "Социальные сети",
     category: "SMM-дизайн",
     description: "Единый визуальный стиль ленты и шаблоны для контента",
-    image: "/images/portfolio-social.jpg",
+    image: `${import.meta.env.BASE_URL}portfolio-social.jpg`,
     wide: false,
   },
   {
@@ -20,7 +21,7 @@ const projects = [
     titleRu: "Рекламный баннер",
     category: "Реклама",
     description: "Промо-креативы для digital-кампаний малого бизнеса",
-    image: "/images/portfolio-banner.jpg",
+    image: `${import.meta.env.BASE_URL}portfolio-banner.jpg`,
     wide: false,
   },
   {
@@ -28,7 +29,7 @@ const projects = [
     titleRu: "Презентация",
     category: "Презентации",
     description: "Структурированная презентация с сильной визуальной иерархией",
-    image: "/images/portfolio-presentation.jpg",
+    image: `${import.meta.env.BASE_URL}portfolio-presentation.jpg`,
     wide: true,
   },
   {
@@ -36,7 +37,7 @@ const projects = [
     titleRu: "Карточка товара",
     category: "Маркетплейсы",
     description: "Продающее оформление карточки для e-commerce",
-    image: "/images/portfolio-product.jpg",
+    image: `${import.meta.env.BASE_URL}portfolio-product.jpg`,
     wide: false,
   },
   {
@@ -44,7 +45,7 @@ const projects = [
     titleRu: "Полиграфия",
     category: "Печать",
     description: "Буклеты и печатные материалы с аккуратной типографикой",
-    image: "/images/portfolio-print.jpg",
+    image: `${import.meta.env.BASE_URL}portfolio-print.jpg`,
     wide: true,
   },
 ];
@@ -97,6 +98,10 @@ export default function Portfolio() {
                   alt={project.titleRu}
                   className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-[1.04]"
                   loading="lazy"
+                  onError={(e) => {
+                    console.error("Не удалось загрузить изображение:", project.image);
+                    e.currentTarget.style.opacity = "0";
+                  }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent opacity-90 transition duration-500 group-hover:opacity-100" />
 
