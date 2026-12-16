@@ -1,11 +1,18 @@
 
+import portfolioBranding from "./portfolio-branding.jpg";
+import portfolioSocial from "./portfolio-social.jpg";
+import portfolioBanner from "./portfolio-banner.jpg";
+import portfolioPresentation from "./portfolio-presentation.jpg";
+import portfolioProduct from "./portfolio-product.jpg";
+import portfolioPrint from "./portfolio-print.jpg";
+
 const projects = [
   {
     title: "Branding",
     titleRu: "Фирменный стиль",
     category: "Айдентика",
     description: "Логотип, носители и визуальная система для локального бренда",
-    image: `${import.meta.env.BASE_URL}portfolio-branding.jpg`,
+    image: portfolioBranding,
     wide: true,
   },
   {
@@ -13,7 +20,7 @@ const projects = [
     titleRu: "Социальные сети",
     category: "SMM-дизайн",
     description: "Единый визуальный стиль ленты и шаблоны для контента",
-    image: `${import.meta.env.BASE_URL}portfolio-social.jpg`,
+    image: portfolioSocial,
     wide: false,
   },
   {
@@ -21,7 +28,7 @@ const projects = [
     titleRu: "Рекламный баннер",
     category: "Реклама",
     description: "Промо-креативы для digital-кампаний малого бизнеса",
-    image: `${import.meta.env.BASE_URL}portfolio-banner.jpg`,
+    image: portfolioBanner,
     wide: false,
   },
   {
@@ -29,7 +36,7 @@ const projects = [
     titleRu: "Презентация",
     category: "Презентации",
     description: "Структурированная презентация с сильной визуальной иерархией",
-    image: `${import.meta.env.BASE_URL}portfolio-presentation.jpg`,
+    image: portfolioPresentation,
     wide: true,
   },
   {
@@ -37,7 +44,7 @@ const projects = [
     titleRu: "Карточка товара",
     category: "Маркетплейсы",
     description: "Продающее оформление карточки для e-commerce",
-    image: `${import.meta.env.BASE_URL}portfolio-product.jpg`,
+    image: portfolioProduct,
     wide: false,
   },
   {
@@ -45,7 +52,7 @@ const projects = [
     titleRu: "Полиграфия",
     category: "Печать",
     description: "Буклеты и печатные материалы с аккуратной типографикой",
-    image: `${import.meta.env.BASE_URL}portfolio-print.jpg`,
+    image: portfolioPrint,
     wide: true,
   },
 ];
@@ -98,10 +105,6 @@ export default function Portfolio() {
                   alt={project.titleRu}
                   className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-[1.04]"
                   loading="lazy"
-                  onError={(e) => {
-                    console.error("Не удалось загрузить изображение:", project.image);
-                    e.currentTarget.style.opacity = "0";
-                  }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent opacity-90 transition duration-500 group-hover:opacity-100" />
 
@@ -130,3 +133,4 @@ export default function Portfolio() {
     </section>
   );
 }
+
