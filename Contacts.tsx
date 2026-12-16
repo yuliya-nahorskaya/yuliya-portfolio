@@ -1,8 +1,9 @@
+
 const contacts = [
   {
     name: "Telegram",
-    value: "@yuliya_design",
-    href: "https://t.me/",
+    value: "@nahorskaya_design",
+    href: "https://t.me/nahorskaya_design",
     hint: "Быстрый ответ",
     icon: (
       <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
@@ -12,8 +13,8 @@ const contacts = [
   },
   {
     name: "Email",
-    value: "hello@yuliya.design",
-    href: "mailto:hello@yuliya.design",
+    value: "juliyanahorskaya@gmail.com",
+    href: "mailto:juliyanahorskaya@gmail.com",
     hint: "Для брифов и файлов",
     icon: (
       <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.7}>
@@ -23,8 +24,8 @@ const contacts = [
   },
   {
     name: "LinkedIn",
-    value: "yuliya-design",
-    href: "https://linkedin.com/",
+    value: "Yuliya Nagorskaya",
+    href: "https://www.linkedin.com/in/юлия-нагорская-8123b1427/",
     hint: "Профессиональный профиль",
     icon: (
       <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
@@ -34,8 +35,8 @@ const contacts = [
   },
   {
     name: "FL.ru",
-    value: "yuliya.design",
-    href: "https://www.fl.ru/",
+    value: "Профиль Юлии Нагорской",
+    href: "https://www.fl.ru/users/3771667/",
     hint: "Профиль фрилансера",
     icon: (
       <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.7}>
