@@ -74,7 +74,6 @@ export default function Hero() {
               ))}
             </div>
           </div>
-
           <div className="relative lg:col-span-5">
             <div className="animate-fade-up delay-200 relative mx-auto max-w-md lg:max-w-none">
               {/* decorative frames */}
@@ -84,7 +83,7 @@ export default function Hero() {
 
               <div className="animate-float relative overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-teal-50 to-white shadow-2xl shadow-teal-900/10 ring-1 ring-ink/5">
                 <img
-                  src="/images/hero-abstract.png"
+                src={`${import.meta.env.BASE_URL}hero-abstract.png`}
                   alt="Абстрактная геометрическая композиция"
                   className="aspect-[4/5] w-full object-cover sm:aspect-square lg:aspect-[4/5]"
                 />
