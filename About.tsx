@@ -7,7 +7,7 @@ export default function About() {
             <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-teal-100/60 to-transparent sm:-inset-6" />
             <div className="relative overflow-hidden rounded-[1.75rem] shadow-xl shadow-teal-900/8 ring-1 ring-ink/5">
               <img
-                src="/images/about-portrait.png"
+                src={`${import.meta.env.BASE_URL}about-portrait.png`}
                 alt="Абстрактный портрет дизайнера"
                 className="aspect-[4/5] w-full object-cover"
               />
